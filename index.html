@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#451621"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Linotte">
+<title>Linotte – Carnet de parties</title>
+<style>
+:root{--wine:#601b2b;--wineDeep:#3f111d;--ink:#221f20;--muted:#6d6667;--paper:#f5f2ee;--white:#fff;--line:#e4ddda;--shadow:0 12px 30px rgba(48,24,24,.08);--radius:21px}
+*{box-sizing:border-box}html{background:var(--paper)}body{margin:0;color:var(--ink);font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased;min-height:100dvh}button,input,select{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bc7889;outline-offset:3px}input,select{width:100%;border:1px solid #ded5d2;border-radius:12px;background:#fff;padding:13px 12px;color:var(--ink);font-size:16px}button{border:none}button svg{vertical-align:middle}h1,h2,h3,p{margin:0}h2{font-size:24px;letter-spacing:-.7px}h3{font-size:15px;letter-spacing:-.15px}p{line-height:1.55}small{font-size:12px;color:var(--muted)}.shell{max-width:760px;margin:auto;padding-bottom:calc(104px + env(safe-area-inset-bottom))}.top{background:linear-gradient(125deg,#3b111c,#6b2334 78%,#803448);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 22px 24px;box-shadow:0 8px 26px #55152822}.top-inner{max-width:720px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px}.brandmark{width:47px;height:47px;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:8px;border:1px solid #ffffff42;border-radius:13px;transform:rotate(-5deg);background:#ffffff09}.brandmark i{border-radius:3px;background:#ffffff2a}.brandmark i:nth-child(1),.brandmark i:nth-child(5),.brandmark i:nth-child(9){background:#f9e3cb}.wordmark{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:600;letter-spacing:-1.6px;line-height:1}.subtitle{font-size:11.5px;color:#ead5dc;margin-top:5px;letter-spacing:.25px}.header-action{background:#ffffff12;color:white;border:1px solid #ffffff29;border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:5px;font-weight:650;font-size:13px}.main{padding:21px 17px 0}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:6px 0 15px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.25px;text-transform:uppercase;color:var(--wine)}.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:#ece5e1;color:#695a59;font-size:12px;font-weight:700;padding:6px 10px;white-space:nowrap}.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:#a68c87}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:17px}.btn{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:13px;padding:13px 17px;min-height:45px;font-weight:700;font-size:14px}.primary{background:var(--wine);color:#fff;box-shadow:0 5px 13px #601b2b20}.primary:active{background:#481320}.secondary{background:#f0e9e6;color:#4d2a2e}.tertiary{background:#fff;border:1px solid var(--line);color:#4d2a2e}.danger{background:#fbe9e8;color:#8f2e25}.full{width:100%}.row{display:flex;align-items:center;gap:10px}.split{display:flex;justify-content:space-between;align-items:center;gap:10px}.stack{display:grid;gap:13px}.muted{color:var(--muted)}.empty{text-align:center;padding:35px 20px;display:grid;gap:10px;justify-items:center}.empty .symbol{border-radius:20px;background:#f3e8e9;color:var(--wine);width:60px;height:60px;display:grid;place-items:center}.empty p{color:var(--muted);max-width:300px;font-size:14px}.players{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.player-card{position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px 12px 11px;min-width:0}.player-card.active{border:2px solid var(--pc);padding:11px 11px 10px;box-shadow:0 3px 12px color-mix(in srgb,var(--pc) 16%, transparent)}.player-card .name{display:block;font-weight:750;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.avatar{flex:0 0 31px;width:31px;height:31px;border-radius:11px;background:var(--pc);color:var(--tc,#fff);display:grid;place-items:center;font-size:13px;font-weight:800}.scoreline{display:flex;justify-content:space-between;align-items:end;margin-top:9px}.score{font-variant-numeric:tabular-nums;font-weight:780;font-size:28px;letter-spacing:-1px;line-height:1}.scoreline small{font-size:11px}.turntag{font-weight:750;font-size:10px;color:var(--pc);white-space:nowrap}.turntag .live{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pc);margin-right:3px;box-shadow:0 0 0 3px color-mix(in srgb,var(--pc) 18%, transparent)}.boardcard{padding:12px;border-radius:22px;border:1px solid #e6d9d4;background:#fff;box-shadow:0 9px 28px #5e1f2810}.board-top{padding:3px 4px 11px;display:flex;justify-content:space-between;align-items:center;gap:10px}.board-top strong{font-size:14px}.board-top small{white-space:nowrap;font-variant-numeric:tabular-nums}.progress{height:5px;border-radius:99px;background:#eee7e3;overflow:hidden;margin:0 4px 12px}.progress span{height:100%;display:block;background:var(--wine);border-radius:99px;transition:width .25s}.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;background:#e8e3e1;border:1px solid #ddd6d3;border-radius:16px;padding:6px;isolation:isolate}.cell{aspect-ratio:1/1;border-radius:9px;min-width:0;background:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;position:relative;color:#292526;border:1px solid #e1dcda;box-shadow:0 1px 2px #1a10100a;transition:transform .12s,background .22s;color-scheme:light;overflow:hidden;font-weight:750;padding:2px}.cell.combo{background:#f4f2f1}.cell.yams{background:#e2dce0;border-color:#cfc2c9;color:#60283a}.cell.claimed{background:var(--pc);color:var(--tc,#fff);border-color:transparent;box-shadow:inset 0 1px 1px #ffffff30, 0 1px 3px #00000014}.cell:disabled{opacity:1}.cell:not(:disabled):active{transform:scale(.94)}.cell .label{font-size:clamp(20px,7vw,34px);line-height:1.05;font-weight:800;letter-spacing:-.8px}.cell .short-label{font-size:clamp(9px,2.1vw,12px);font-weight:650;line-height:1;opacity:.68;white-space:nowrap}.cell.yams .label{font-size:clamp(16px,5vw,25px);letter-spacing:-.5px}.cell.claimed .short-label{opacity:.9}.cell.claimed::after{content:attr(data-player);position:absolute;right:4px;top:3px;font-size:8px;font-weight:850;opacity:.7}.cell.winning{box-shadow:inset 0 0 0 3px #fff,0 0 0 2px var(--pc);z-index:2;animation:winpulse 1s ease-in-out 2}.cell.last{outline:2px dashed color-mix(in srgb,var(--pc) 70%,black);outline-offset:2px;z-index:1}@keyframes winpulse{50%{transform:scale(.91)}}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 9px}.hint{display:flex;align-items:center;justify-content:center;gap:7px;min-height:25px;font-size:12px;color:var(--muted);text-align:center}.hint strong{color:var(--wine)}.legend{padding:14px 5px 4px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px;color:#6b6160;font-size:11px}.legend b{color:#282222;margin-right:3px}.finish{margin-top:11px}.result-card{background:#fffaf6;border:1px solid #e6d6c9;border-radius:18px;padding:15px;margin-bottom:13px;display:flex;align-items:center;gap:12px}.result-card .trophy{flex:none;width:47px;height:47px;border-radius:14px;background:#f1ddc2;color:#8e572a;display:grid;place-items:center}.result-card h2{font-size:20px}.result-card p{font-size:12px;color:#816b5c}.startbox{display:grid;gap:9px;margin-top:14px}.startbox p{text-align:center;font-size:13px;color:var(--muted)}.bottom-wrap{position:fixed;bottom:0;left:0;right:0;z-index:9;background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}.bottom{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:7px 8px}.nav{background:none;color:#827778;min-width:0;padding:7px 2px;border-radius:15px;display:grid;justify-items:center;gap:4px;font-size:10.5px;font-weight:700}.nav svg{width:23px;height:23px;stroke-width:1.85}.nav[aria-current=page]{color:var(--wine);background:#f3e7e9}.nav[aria-current=page] svg{stroke-width:2.3}.listrow{display:flex;align-items:center;gap:12px;border-bottom:1px solid #eee8e5;padding:13px 0}.listrow:last-child{border-bottom:0}.listrow strong{display:block;font-size:15px}.listrow small{display:block;margin-top:4px}.listrow .grow{flex:1;min-width:0;overflow-wrap:anywhere}.icon-btn{width:40px;height:40px;border-radius:12px;background:#f5f0ee;color:#583b3d;display:grid;place-items:center}.profile-avatar{width:42px;height:42px;border-radius:14px;background:var(--pc);color:var(--tc,#fff);display:grid;place-items:center;font-weight:800;font-size:18px;flex-shrink:0}.stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{border-radius:15px;border:1px solid #e9e1dd;background:#fff;padding:14px 12px;min-width:0}.metric small{font-weight:650;display:block;margin-bottom:6px}.metric strong{font-size:25px;letter-spacing:-.65px;font-variant-numeric:tabular-nums}.metric span{display:block;font-size:11px;color:var(--muted);margin-top:4px}.chartcard{display:grid;gap:14px}.barrow{display:grid;grid-template-columns:minmax(76px,.7fr) 1.65fr 62px;gap:8px;align-items:center;font-size:12px}.barrow .bartrack{height:9px;background:#f2edeb;border-radius:20px;overflow:hidden}.barrow .bartrack i{display:block;height:100%;background:var(--bar,#7b3547);border-radius:20px}.barrow .value{text-align:right;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap}.heat{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.heat div{aspect-ratio:1;border:1px solid #e6dcd8;border-radius:10px;display:grid;place-content:center;text-align:center;gap:3px;background:color-mix(in srgb,var(--wine) calc(var(--heat)*1%),#fff);color:var(--heattext)}.heat b{font-size:18px}.heat small{font-size:11px;color:inherit;opacity:.9}.history-row{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px;text-align:left;width:100%;color:var(--ink);display:grid;gap:8px;box-shadow:0 3px 10px #33112206}.history-row .vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:9px;align-items:center;font-weight:750}.history-row .vs span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.history-row .vs span:last-child{text-align:right}.history-row .vs b{font-variant-numeric:tabular-nums;background:#f3efec;padding:7px 9px;border-radius:10px;font-size:16px}.dot{width:8px;height:8px;border-radius:100%;display:inline-block;vertical-align:1px;margin-right:4px;background:var(--pc)}.history-row .matchresult{font-size:12px;color:var(--wine);font-weight:750}.history-row .matchdate{font-size:11px;color:var(--muted)}.filter{display:grid;gap:8px;margin-bottom:12px}.field{display:grid;gap:7px}.field label{font-weight:700;font-size:13px;color:#544849}.field p{font-size:12px;color:var(--muted)}.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.swatch{aspect-ratio:1;border-radius:50%;background:var(--pc);width:100%;max-width:46px;position:relative;box-shadow:inset 0 0 0 1px #0000000c}.swatch.selected{outline:2px solid var(--pc);outline-offset:3px}.modalback{position:fixed;inset:0;z-index:30;background:#2c111b75;display:flex;align-items:end;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom));backdrop-filter:blur(5px)}.modal{background:#fff;border-radius:24px;width:min(100%,520px);max-height:calc(100dvh - 26px - env(safe-area-inset-top));overflow:auto;padding:21px 19px;box-shadow:0 18px 70px #23101744;animation:slide .18s ease-out}.modal h2{font-size:23px}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.modal-actions{display:grid;gap:9px;margin-top:17px}.modal .close{background:#eee9e6;color:#5a4949;border-radius:50%;width:32px;height:32px;font-size:21px;display:grid;place-items:center}.modalback[hidden]{display:none}.notice{font-size:12px;line-height:1.45;color:#79645d;background:#f7f0e9;border-radius:12px;padding:11px}.error{color:#a5363b;font-size:12px;line-height:1.5}.toast{position:fixed;bottom:calc(84px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:40;color:#fff;background:#3e222a;padding:11px 15px;border-radius:12px;font-size:13px;box-shadow:0 8px 20px #0002;max-width:calc(100% - 24px);text-align:center;pointer-events:none}.toast[hidden]{display:none}.backupbuttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sep{height:1px;background:var(--line);margin:10px 0}.tiny{font-size:11px;color:var(--muted);line-height:1.5}.inline-link{color:var(--wine);font-size:13px;font-weight:700;background:none;padding:6px}.rules{background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:13px;padding:11px 12px}.rules summary{font-weight:700;font-size:13px;cursor:pointer;color:#665457}.rules p{font-size:12px;color:var(--muted);margin-top:8px}.footer{margin-top:17px;text-align:center;font-size:11px;color:var(--muted)}@keyframes slide{from{transform:translateY(17px);opacity:.5}to{transform:translateY(0);opacity:1}}@media(min-width:560px){.main{padding:25px 22px 0}.boardcard{max-width:530px;margin:auto;padding:15px}.players{max-width:530px;margin:0 auto 15px}.gamepanel{max-width:530px;margin:auto}.cell .label{font-size:39px}.cell .short-label{font-size:12px}.cell.yams .label{font-size:27px}.board{gap:7px;padding:8px}.modalback{align-items:center}.stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><div class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><h1 class="wordmark">Linotte</h1><p class="subtitle">Carnet de parties</p></div></div><button class="header-action" id="new-top"><span id="plus-icon"></span> Partie</button></div></header>
+<div class="shell"><main id="main" class="main"></main></div>
+<div class="bottom-wrap"><nav class="bottom" id="nav" aria-label="Navigation principale"></nav></div>
+<div class="modalback" id="modalback" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal"></section></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<input type="file" id="importfile" accept=".json,application/json" hidden>
+<script>
+"use strict";
+const ICONS={
+play:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>',
+history:'<path d="M3 12a9 9 0 1 1 2.64 6.36M3 12V5m0 7h7"/><path d="M12 7v5l3 2"/>',
+stats:'<path d="M4 20h16M6 17v-6m6 6V4m6 13V8"/>',
+users:'<circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6m4 9v-2a5 5 0 0 0-3-4"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',
+undo:'<path d="M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/>',
+skip:'<path d="m6 5 10 7-10 7V5zM19 5v14"/>',
+trophy:'<path d="M8 21h8m-4-4v4M7 4h10v6a5 5 0 0 1-10 0V4ZM7 6H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4"/>',
+edit:'<path d="m15 5 4 4M4 20l5-1 11-11a2 2 0 0 0-4-4L5 15l-1 5Z"/>',
+download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
+upload:'<path d="M12 15V3m-5 5 5-5 5 5M4 17v4h16v-4"/>',
+arrow:'<path d="m9 18 6-6-6-6"/>',
+info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>',
+check:'<path d="m5 12 4 4L19 6"/>',
+trash:'<path d="M4 7h16M9 7V4h6v3m3 0-1 14H7L6 7m4 4v6m4-6v6"/>',
+close:'<path d="m6 6 12 12M18 6 6 18"/>'
+};
+const svg=(name,size=21)=>'<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[name]+'</svg>';
+const LAYOUT=['1','3','A','4','6','2','C','S','F','5','P','F','Y','A','Q','6','S','Q','P','1','3','2','C','5','4'];
+const COMBO={S:'Sec',Q:'Quinte',P:'Petite',C:'Carré',A:'Appel',F:'Full',Y:'Yams'};
+const CATS=['1','2','3','4','5','6','S','Q','P','C','A','F','Y'];
+const PALETTE=['#B9384C','#246C86','#397F66','#7149A0','#CF782D','#253B67','#B1872A','#D65F91','#507B35','#616368','#8C4930','#618CBA'];
+const STORE='linotte.carnet.v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+const blank=()=>({version:1,players:[],history:[],active:null});
+let data=blank(),storeOK=true, tab='play', viewGameId=null, statsPlayer='all', statsOpponent='all', historyPlayer='all', statsBasis='cases', toastTimer, modalMode=null;
+try{const raw=localStorage.getItem(STORE);if(raw)data=validate(JSON.parse(raw));}catch(e){storeOK=false;}
+function save(){try{localStorage.setItem(STORE,JSON.stringify(data));storeOK=true;}catch(e){storeOK=false;toast('Sauvegarde locale indisponible : exportez vos données.');}}
+function toast(message){clearTimeout(toastTimer);$('toast').textContent=message;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,3300);}
+function styleColor(c){return /^#[0-9a-f]{6}$/i.test(c)?c:'#777777'}
+function contrast(hex){let h=styleColor(hex).slice(1);const [r,g,b]=[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b>.41?'#202020':'#fff';}
+function pStyle(p){return '--pc:'+styleColor(p.color)+';--tc:'+contrast(p.color)}
+function initials(s){return String(s).trim().split(/\s+/).slice(0,2).map(x=>[...x][0]?.toUpperCase()||'').join('');}
+function player(id,game=null){return game?.players?.find(p=>p.id===id)||data.players.find(p=>p.id===id)||{id,name:'Joueur',color:'#777777'}}
+function pct(n,d){return d?Math.round(n/d*100)+' %':'—'}
+function dateStr(s){return new Date(s).toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})}
+function number(n){return Number(n).toLocaleString('fr-FR',{maximumFractionDigits:1})}
+function catName(c){return COMBO[c]||('Brelan de '+c)}
+function label(c){return c==='Y'?'Yams':c}
+function normLayout(l){return Array.isArray(l)&&l.length===25&&l.every(c=>CATS.includes(c))?l.slice():LAYOUT.slice()}
+function calc(board,ids){
+  let scores=Object.fromEntries(ids.map(id=>[id,0])), threes=Object.fromEntries(ids.map(id=>[id,0])), fours=Object.fromEntries(ids.map(id=>[id,0])), wins=[];
+  for(let i=0;i<25;i++){
+    const id=board[i];if(!id||!ids.includes(id))continue;
+    const r=Math.floor(i/5),c=i%5;
+    for(const [dr,dc] of [[0,1],[1,0],[1,1],[1,-1]]){
+      const pr=r-dr,pc=c-dc;if(pr>=0&&pr<5&&pc>=0&&pc<5&&board[pr*5+pc]===id)continue;
+      let rr=r,cc=c,run=[];while(rr>=0&&rr<5&&cc>=0&&cc<5&&board[rr*5+cc]===id){run.push(rr*5+cc);rr+=dr;cc+=dc;}
+      if(run.length===5)wins.push({id,cells:run});
+      else if(run.length===4){scores[id]+=2;fours[id]++}
+      else if(run.length===3){scores[id]++;threes[id]++}
+    }
+  }
+  return {scores,threes,fours,wins}
+}
+function rebuild(g){
+ const board=Array(25).fill(null);let turn=g.start;
+ for(const m of g.moves){if(m.index!==null)board[m.index]=m.player;turn=g.players[0].id===m.player?g.players[1].id:g.players[0].id;}
+ g.board=board;g.turn=turn;return g;
+}
+function gameResult(g,reason){
+ let a=calc(g.board,g.players.map(p=>p.id));let [x,y]=g.players.map(p=>p.id);
+ let winner=a.wins[0]?.id||(a.scores[x]===a.scores[y]?null:a.scores[x]>a.scores[y]?x:y);
+ return {reason,winner,scores:a.scores,threes:a.threes,fours:a.fours,winning:a.wins.flatMap(w=>w.cells),ended:new Date().toISOString()};
+}
+function newGame(id1,id2,start){
+ let ps=[player(id1),player(id2)].map(p=>({id:p.id,name:p.name,color:p.color}));
+ data.active={id:uid(),players:ps,layout:LAYOUT.slice(),start,turn:start,board:Array(25).fill(null),moves:[],created:new Date().toISOString(),result:null};
+ viewGameId=null;tab='play';save();closeModal();render();
+}
+function finish(reason){const g=data.active;if(!g||g.result)return;g.result=gameResult(g,reason);data.history.push(JSON.parse(JSON.stringify(g)));save();render();toast('Partie enregistrée');}
+function claim(index){
+ const g=data.active;if(!g||g.result||g.board[index]!==null)return;
+ g.moves.push({player:g.turn,index,time:new Date().toISOString()});rebuild(g);
+ let a=calc(g.board,g.players.map(p=>p.id));if(a.wins.length){finish('alignement');return}
+ if(g.board.every(Boolean)){finish('complet');return}save();render();
+}
+function pass(){const g=data.active;if(!g||g.result)return;g.moves.push({player:g.turn,index:null,time:new Date().toISOString()});rebuild(g);save();render();toast('Tour passé');}
+function reopen(){const g=data.active;if(!g||!g.result)return;data.history=data.history.filter(h=>h.id!==g.id);g.result=null;save();render();toast('Partie rouverte');}
+function undo(){const g=data.active;if(!g||!g.moves.length)return;if(g.result){data.history=data.history.filter(h=>h.id!==g.id);g.result=null}g.moves.pop();rebuild(g);save();render();toast('Dernier tour annulé');}
+function onlyY(g){let empty=g.board.map((p,i)=>p===null?i:-1).filter(i=>i>=0);return empty.length===1&&g.layout[empty[0]]==='Y'}
+function noYams(){if(!data.active||data.active.result||!onlyY(data.active))return;confirmModal('Terminer sans Yams ?','Le Yams restera vide. Le résultat sera calculé à partir des alignements actuels.','Terminer',()=>{closeModal();finish('sans-yams')});}
+function boardHTML(g,readOnly=false){
+ let b=g?.board||Array(25).fill(null),layout=g?.layout||LAYOUT,last=g?.moves?.length?g.moves[g.moves.length-1].index:null;
+ let winning=g?.result?.winning||[];
+ return '<div class="board">'+layout.map((c,i)=>{
+  const p=b[i]?player(b[i],g):null;
+  const desc=catName(c),claimed=!!p,klass='cell '+(c==='Y'?'yams':COMBO[c]?'combo':'')+(claimed?' claimed':'')+(winning.includes(i)?' winning':'')+(!readOnly&&claimed&&last===i&&!g?.result?' last':'');
+  return '<button type="button" class="'+klass+'" data-cell="'+i+'" '+(claimed||readOnly||!g||g.result?'disabled ':'')+ (p?'style="'+pStyle(p)+'" data-player="'+(g.players.findIndex(x=>x.id===p.id)+1)+'" ':'')+'aria-label="'+esc(desc+', ligne '+(Math.floor(i/5)+1)+', colonne '+(i%5+1)+(p?', '+p.name:''))+'"><span class="label">'+label(c)+'</span>'+(COMBO[c]&&c!=='Y'?'<span class="short-label">'+COMBO[c]+'</span>':'')+'</button>';
+ }).join('')+'</div>';
+}
+function legend(){return '<div class="legend">'+['S','Q','P','C','A','F','Y'].map(c=>'<span><b>'+c+'</b>'+COMBO[c]+'</span>').join('')+'</div>'}
+function gamePanel(g,readOnly=false){
+ let b=g.board,a=calc(b,g.players.map(p=>p.id)),count=b.filter(Boolean).length;
+ let result=g.result;
+ let playersHTML=g.players.map(p=>{
+ let active=!result&&g.turn===p.id;
+ return '<div class="player-card '+(active?'active':'')+'" style="'+pStyle(p)+'"><div class="row"><span class="avatar">'+esc(initials(p.name))+'</span><span class="name">'+esc(p.name)+'</span></div><div class="scoreline"><div><div class="score">'+a.scores[p.id]+'</div><small>points</small></div><div style="text-align:right"><div class="turntag">'+(active?'<i class="live"></i>À jouer':result&&result.winner===p.id?'Victoire':'&nbsp;')+'</div><small>'+b.filter(x=>x===p.id).length+' cases</small></div></div></div>';
+ }).join('');
+ let resultHTML=result?'<div class="result-card"><div class="trophy">'+svg('trophy',26)+'</div><div><h2>'+esc(result.winner?player(result.winner,g).name+' gagne !':'Match nul')+'</h2><p>'+ (result.reason==='alignement'?'Alignement de 5 cases':result.reason==='sans-yams'?'Partie terminée sans Yams':'Plateau complet')+'</p></div></div>':'';
+ let cur=player(g.turn,g);
+ return '<div class="gamepanel">'+resultHTML+'<div class="players">'+playersHTML+'</div><div class="boardcard"><div class="board-top"><strong>Plateau</strong><small>'+count+' / 25 cases</small></div><div class="progress"><span style="width:'+count/25*100+'%"></span></div>'+boardHTML(g,readOnly)+legend()+'</div>'+
+ (readOnly?'<div class="footer">'+g.moves.length+' tours enregistrés · '+dateStr(g.created)+'</div>':
+ result?'<div class="actions"><button class="btn secondary" data-act="'+(result.reason==='sans-yams'?'reopen':'undo')+'">'+svg('undo')+(result.reason==='sans-yams'?'Rouvrir':'Annuler le tour')+'</button><button class="btn primary" data-act="new">'+svg('plus')+'Rejouer</button></div>':
+ '<div class="actions"><button class="btn secondary" data-act="undo" '+(!g.moves.length?'disabled':'')+'>'+svg('undo')+'Annuler</button><button class="btn tertiary" data-act="pass">'+svg('skip')+'Passer le tour</button></div><div class="hint"><span class="dot" style="'+pStyle(cur)+'"></span><strong>'+esc(cur.name)+'</strong> · sélectionne une case libre</div>'+
+ (onlyY(g)?'<button class="btn primary full finish" data-act="noY">Terminer sans Yams</button>':''))+'</div>';
+}
+function renderPlay(){
+ let g=data.active;
+ if(g)return '<div class="sectionhead gamepanel"><div><div class="eyebrow">Partie 1 contre 1</div><h2>'+(g.result?'Partie terminée':'À vos dés !')+'</h2></div><span class="pill">'+(g.result?'Terminée':'En cours')+'</span></div>'+gamePanel(g)+'<div class="gamepanel"><details class="rules"><summary>Règles de comptage</summary><p>Un alignement maximal de 3 rapporte 1 point, un alignement maximal de 4 rapporte 2 points. Les lignes, colonnes et diagonales comptent. Un alignement de 5 gagne immédiatement, indépendamment du score. Les dés sont lancés physiquement ; l’app enregistre seulement les cases jouées et les tours passés.</p></details></div>';
+ return '<div class="sectionhead gamepanel"><div><div class="eyebrow">Partie 1 contre 1</div><h2>À vos dés !</h2></div><span class="pill">Nouveau</span></div><div class="boardcard"><div class="board-top"><strong>Plateau</strong><small>25 cases</small></div>'+boardHTML(null,true)+legend()+'</div><div class="startbox gamepanel"><button class="btn primary full" data-act="new">'+svg('plus')+'Nouvelle partie</button><p>Choisissez deux joueurs, puis lancez vos propres dés.</p></div>';
+}
+function renderPlayers(){
+ const players=data.players;
+ return '<div class="sectionhead"><div><div class="eyebrow">Profils</div><h2>Joueurs</h2></div><button class="btn primary" data-act="add">'+svg('plus',18)+'Ajouter</button></div>'+
+ (!players.length?'<div class="card empty"><div class="symbol">'+svg('users',30)+'</div><h3>Créez vos joueurs</h3><p>Chaque joueur garde son nom, sa couleur et ses statistiques d’une partie à l’autre.</p><button class="btn primary" data-act="add">Créer un joueur</button></div>':
+ '<div class="card">'+players.map(p=>{let h=data.history.filter(g=>g.players.some(x=>x.id===p.id));let w=h.filter(g=>g.result.winner===p.id).length;return '<div class="listrow"><span class="profile-avatar" style="'+pStyle(p)+'">'+esc(initials(p.name))+'</span><div class="grow"><strong>'+esc(p.name)+'</strong><small>'+h.length+' partie'+(h.length===1?'':'s')+' · '+w+' victoire'+(w===1?'':'s')+'</small></div><button class="icon-btn" data-edit="'+esc(p.id)+'" aria-label="Modifier '+esc(p.name)+'">'+svg('edit')+'</button><button class="icon-btn" data-profile-stats="'+esc(p.id)+'" aria-label="Statistiques de '+esc(p.name)+'">'+svg('stats')+'</button></div>'}).join('')+'</div>')+
+ '<div class="card stack" style="margin-top:15px"><h3>Données et sauvegarde</h3><p class="tiny">Les profils et les parties sont enregistrés sur cet appareil. Exportez régulièrement une copie pour changer de téléphone ou restaurer votre historique.</p><div class="backupbuttons"><button class="btn secondary" data-act="export">'+svg('download',18)+'Exporter</button><button class="btn tertiary" data-act="import">'+svg('upload',18)+'Importer</button></div><button class="btn tertiary full" data-act="csv">'+svg('download',18)+'Exporter les parties CSV</button></div>';
+}
+function options(selected,allText,exclude=null){return '<option value="all" '+(selected==='all'?'selected':'')+'>'+allText+'</option>'+data.players.filter(p=>p.id!==exclude).map(p=>'<option value="'+esc(p.id)+'" '+(p.id===selected?'selected':'')+'>'+esc(p.name)+'</option>').join('')}
+function renderHistory(){
+ if(viewGameId){let g=data.history.find(x=>x.id===viewGameId);if(!g){viewGameId=null;return renderHistory()}
+ return '<div class="sectionhead"><button class="btn tertiary" data-act="backHistory">‹ Historique</button><button class="icon-btn" data-delete-game="'+esc(g.id)+'" aria-label="Supprimer la partie">'+svg('trash')+'</button></div>'+gamePanel(g,true)}
+ let matches=data.history.filter(g=>historyPlayer==='all'||g.players.some(p=>p.id===historyPlayer)).slice().sort((a,b)=>new Date(b.result.ended)-new Date(a.result.ended));
+ return '<div class="sectionhead"><div><div class="eyebrow">Vos parties</div><h2>Historique</h2></div><span class="pill">'+matches.length+' partie'+(matches.length===1?'':'s')+'</span></div><div class="filter"><select id="history-filter" aria-label="Filtrer par joueur">'+options(historyPlayer,'Tous les joueurs')+'</select></div>'+
+ (!matches.length?'<div class="card empty"><div class="symbol">'+svg('history',30)+'</div><h3>Aucune partie terminée</h3><p>Les résultats et les plateaux seront conservés ici.</p><button class="btn primary" data-act="new">Jouer une partie</button></div>':
+ '<div class="stack">'+matches.map(g=>{const [p,q]=g.players,r=g.result;return '<button class="history-row" data-game="'+esc(g.id)+'"><div class="split"><span class="matchdate">'+dateStr(r.ended)+'</span><span class="matchresult">'+esc(r.winner?player(r.winner,g).name+' gagne':'Match nul')+'</span></div><div class="vs"><span><i class="dot" style="'+pStyle(p)+'"></i>'+esc(p.name)+'</span><b>'+r.scores[p.id]+' – '+r.scores[q.id]+'</b><span>'+esc(q.name)+' <i class="dot" style="'+pStyle(q)+'"></i></span></div><div class="split"><small>'+({alignement:'Alignement de 5',complet:'Plateau complet','sans-yams':'Sans Yams'}[r.reason])+'</small>'+svg('arrow',17)+'</div></button>'}).join('')+'</div>');
+}
+function computeStats(pid,opp){
+ const games=data.history.filter(g=>(pid==='all'||g.players.some(p=>p.id===pid))&&(opp==='all'||g.players.some(p=>p.id===opp)));
+ const rec={games:games.length,entries:0,wins:0,losses:0,draws:0,points:0,turns:0,passes:0,placed:0,align:0,threes:0,fours:0,allCats:Object.fromEntries(CATS.map(c=>[c,0])),byCell:Array(25).fill(0),byCellAvail:Array(25).fill(0)};
+ for(const g of games){
+  const ps=g.players.filter(p=>pid==='all'||p.id===pid);
+  for(const p of ps){rec.entries++;let r=g.result;rec.wins+=Number(r.winner===p.id);rec.draws+=Number(r.winner===null);rec.losses+=Number(r.winner!==null&&r.winner!==p.id);rec.points+=r.scores[p.id]||0;rec.threes+=r.threes[p.id]||0;rec.fours+=r.fours[p.id]||0;rec.align+=Number(r.winner===p.id&&r.reason==='alignement');
+   for(let i=0;i<25;i++)rec.byCellAvail[i]++;
+   for(const m of g.moves.filter(m=>m.player===p.id)){rec.turns++;if(m.index===null){rec.passes++;continue}rec.placed++;rec.allCats[g.layout[m.index]]++;rec.byCell[m.index]++}
+  }
+ }
+ return rec;
+}
+function metric(l,v,n=''){return '<div class="metric"><small>'+l+'</small><strong>'+v+'</strong>'+(n?'<span>'+n+'</span>':'')+'</div>'}
+function renderStats(){
+ if(statsPlayer!=='all'&&!data.players.some(p=>p.id===statsPlayer))statsPlayer='all';
+ if(statsOpponent===statsPlayer||!data.players.some(p=>p.id===statsOpponent))statsOpponent='all';
+ let s=computeStats(statsPlayer,statsOpponent),isAll=statsPlayer==='all',color=isAll?'#743448':player(statsPlayer).color;
+ let title='<div class="sectionhead"><div><div class="eyebrow">Performances</div><h2>Statistiques</h2></div></div><div class="filter"><select id="stats-player" aria-label="Joueur">'+options(statsPlayer,'Tous les joueurs')+'</select>'+(isAll?'':'<select id="stats-opponent" aria-label="Adversaire">'+options(statsOpponent,'Tous les adversaires',statsPlayer)+'</select>')+'</div>';
+ if(!s.games)return title+'<div class="card empty"><div class="symbol">'+svg('stats',30)+'</div><h3>Pas encore de données</h3><p>Terminez une partie pour découvrir les résultats, les combinaisons et les cases les plus jouées.</p></div>';
+ let m=metric('Parties',s.games)+(!isAll?metric('Taux de victoire',pct(s.wins,s.games))+metric('Victoires',s.wins)+metric('Défaites',s.losses)+metric('Matchs nuls',s.draws):metric('Parties décisives',pct(s.games-s.draws/2,s.games))+metric('Matchs nuls',s.draws/2))+
+ metric(isAll?'Points / joueur / partie':'Points moyens / partie',number(s.points/s.entries))+metric(isAll?'Cases / joueur / partie':'Cases moyennes / partie',number(s.placed/s.entries))+metric('Tours avec une case',pct(s.placed,s.turns),s.placed+' sur '+s.turns)+metric('Victoires par 5',s.align)+metric('Suites de 3',s.threes)+metric('Suites de 4',s.fours);
+ let cats=CATS.slice().sort((a,b)=>s.allCats[b]-s.allCats[a]||CATS.indexOf(a)-CATS.indexOf(b));
+ let den=statsBasis==='tours'?s.turns:s.placed;let rows=cats.map(c=>{let n=s.allCats[c],p=den?n/den*100:0;return '<div class="barrow"><span>'+catName(c)+'</span><div class="bartrack" style="--bar:'+styleColor(color)+'"><i style="width:'+p+'%"></i></div><span class="value">'+n+' · '+pct(n,den)+'</span></div>'}).join('');
+ let max=Math.max(...s.byCell,1);let heat=LAYOUT.map((c,i)=>{let strength=Math.round(s.byCell[i]/max*85);return '<div style="--heat:'+strength+';--heattext:'+(strength>53?'white':'#543d43')+'" title="'+esc(catName(c))+'"><b>'+label(c)+'</b><small>'+s.byCell[i]+' · '+pct(s.byCell[i],s.byCellAvail[i])+'</small></div>'}).join('');
+ let ranking=data.players.map(p=>({p,s:computeStats(p.id,'all')})).filter(x=>x.s.games).sort((a,b)=>b.s.wins/b.s.games-a.s.wins/a.s.games||b.s.wins-a.s.wins);
+ return title+'<div class="stack"><div class="stat-grid">'+m+'</div>'+(isAll&&ranking.length?'<div class="card chartcard"><h3>Classement des joueurs</h3>'+ranking.map(({p,s})=>'<div class="listrow" style="padding:5px 0"><span class="avatar" style="'+pStyle(p)+'">'+esc(initials(p.name))+'</span><div class="grow"><strong>'+esc(p.name)+'</strong><small>'+s.wins+' V · '+s.losses+' D · '+s.draws+' N</small></div><strong>'+pct(s.wins,s.games)+'</strong></div>').join('')+'</div>':'')+
+ '<div class="card chartcard"><div><h3>Combinaisons choisies</h3><p class="tiny">Les lancers non sélectionnés ne sont pas mesurés. Choisissez le dénominateur ci-dessous.</p></div><select id="stats-basis" aria-label="Dénominateur des fréquences"><option value="cases" '+(statsBasis==='cases'?'selected':'')+'>Sur les '+s.placed+' cases validées</option><option value="tours" '+(statsBasis==='tours'?'selected':'')+'>Sur les '+s.turns+' tours joués</option></select>'+rows+'</div><div class="card chartcard"><div><h3>Carte des cases jouées</h3><p class="tiny">Nombre de prises · fréquence par joueur et par partie. Les cases foncées sont les plus choisies.</p></div><div class="heat">'+heat+'</div></div></div>';
+}
+function render(){
+ $('nav').innerHTML=[['play','Jouer','play'],['history','Historique','history'],['stats','Stats','stats'],['players','Joueurs','users']].map(([id,t,icon])=>'<button class="nav" data-tab="'+id+'" '+(id===tab?'aria-current="page"':'')+'>'+svg(icon)+'<span>'+t+'</span></button>').join('');
+ $('main').innerHTML=({play:renderPlay,history:renderHistory,stats:renderStats,players:renderPlayers}[tab])()+(!storeOK?'<div class="notice" style="margin-top:15px">La sauvegarde locale est indisponible. Exportez vos données avant de fermer.</div>':'');
+}
+function navigate(t){tab=t;viewGameId=null;render();window.scrollTo(0,0)}
+function openModal(title,content,mode){modalMode=mode;$('modal').innerHTML='<div class="modal-head"><h2 id="modal-title">'+title+'</h2><button class="close" data-act="close" aria-label="Fermer">'+svg('close',18)+'</button></div>'+content;$('modalback').hidden=false;document.body.style.overflow='hidden'}
+function closeModal(){modalMode=null;$('modalback').hidden=true;document.body.style.overflow=''}
+function confirmModal(title,msg,button,action){openModal(title,'<p class="muted">'+esc(msg)+'</p><div class="modal-actions"><button class="btn primary full" id="confirm">'+esc(button)+'</button><button class="btn tertiary full" data-act="close">Annuler</button></div>','confirm');$('confirm').onclick=action}
+let returnToNew=false;
+function newModal(){
+ if(data.active&&!data.active.result&&data.active.moves.length>0){
+ confirmModal('Commencer une nouvelle partie ?','La partie en cours sera abandonnée si vous lancez une nouvelle partie. Elle ne comptera pas dans les statistiques.','Continuer',()=>{closeModal();setupModal()});return
+ }setupModal();
+}
+function setupModal(){
+ if(data.players.length<2){openModal('Nouvelle partie','<div class="stack"><p class="muted">Deux joueurs sont nécessaires. Créez '+(data.players.length===0?'deux profils':'un deuxième profil')+' pour commencer.</p><button class="btn primary full" id="quick-add">'+svg('plus')+'Créer un joueur</button></div>','new');$('quick-add').onclick=()=>profileModal(null,true);return}
+ let prev=data.active?.players?.map(p=>p.id)||[],a=data.players.some(p=>p.id===prev[0])?prev[0]:data.players[0].id,b=data.players.some(p=>p.id===prev[1])&&prev[1]!==a?prev[1]:data.players.find(p=>p.id!==a).id;
+ const opts=(s)=>data.players.map(p=>'<option value="'+esc(p.id)+'" '+(s===p.id?'selected':'')+'>'+esc(p.name)+'</option>').join('');
+ openModal('Nouvelle partie','<form id="gameform" class="stack"><div class="field"><label for="p1">Joueur 1</label><select id="p1">'+opts(a)+'</select></div><div class="field"><label for="p2">Joueur 2</label><select id="p2">'+opts(b)+'</select></div><div class="field"><label for="starter">Premier tour</label><select id="starter"><option value="one">Joueur 1</option><option value="two">Joueur 2</option><option value="random">Au hasard</option></select></div><div class="error" id="game-error" aria-live="polite"></div><button class="btn primary full" type="submit">Lancer la partie</button><button class="btn tertiary full" type="button" id="quick-add">'+svg('plus',18)+'Nouveau joueur</button></form>','new');
+ $('quick-add').onclick=()=>profileModal(null,true);
+ $('gameform').onsubmit=e=>{e.preventDefault();let p1=$('p1').value,p2=$('p2').value;if(p1===p2){$('game-error').textContent='Choisissez deux joueurs différents.';return}if(player(p1).color.toLowerCase()===player(p2).color.toLowerCase()){$('game-error').textContent='Choisissez des joueurs de couleurs différentes pour distinguer leurs cases.';return}let mode=$('starter').value;newGame(p1,p2,mode==='random'?(Math.random()<.5?p1:p2):mode==='one'?p1:p2)};
+}
+let selectedColor=PALETTE[0];
+function profileModal(id=null,back=false){
+ let p=id?player(id):null;returnToNew=back;selectedColor=p?.color||PALETTE.find(c=>!data.players.some(p=>p.color===c))||PALETTE[0];
+ openModal(p?'Modifier le joueur':'Créer un joueur','<form id="profileform" class="stack"><div class="field"><label for="pname">Prénom ou nom</label><input id="pname" required maxlength="35" placeholder="Ex. Théophile" value="'+esc(p?.name||'')+'" autocomplete="off"></div><div class="field"><label>Couleur du joueur</label><div class="swatches" id="swatches"></div><div class="split"><label for="customcolor">Couleur personnalisée</label><input id="customcolor" type="color" value="'+selectedColor+'" style="width:60px;height:42px;padding:4px"></div></div><div class="error" id="profile-error"></div><button type="submit" class="btn primary full">'+(p?'Enregistrer':'Créer le joueur')+'</button></form>','profile');
+ function paint(){$('swatches').innerHTML=PALETTE.map(c=>'<button class="swatch '+(c.toLowerCase()===selectedColor.toLowerCase()?'selected':'')+'" type="button" data-color="'+c+'" style="--pc:'+c+'" aria-label="Couleur '+c+'" aria-pressed="'+(c.toLowerCase()===selectedColor.toLowerCase())+'"></button>').join('');$('customcolor').value=selectedColor;}
+ paint();$('swatches').onclick=e=>{let b=e.target.closest('[data-color]');if(!b)return;selectedColor=b.dataset.color;paint()};$('customcolor').oninput=e=>{selectedColor=e.target.value;paint()};
+ $('profileform').onsubmit=e=>{e.preventDefault();let name=$('pname').value.trim();if(!name){$('profile-error').textContent='Saisissez un nom.';return}if(data.players.some(x=>x.id!==id&&x.name.toLowerCase()===name.toLowerCase())){$('profile-error').textContent='Ce nom est déjà utilisé.';return}let next={id:id||uid(),name,color:selectedColor};if(id)data.players=data.players.map(x=>x.id===id?next:x);else data.players.push(next);save();closeModal();render();toast(p?'Profil modifié':'Joueur créé');if(back)setupModal()};
+}
+function validate(v){
+ if(!v||v.version!==1||!Array.isArray(v.players)||!Array.isArray(v.history))throw new Error('Format non reconnu');
+ const validP=p=>p&&typeof p.id==='string'&&typeof p.name==='string'&&p.name.trim()&&p.name.length<=100&&/^#[a-fA-F0-9]{6}$/.test(p.color);
+ if(v.players.some(p=>!validP(p))||new Set(v.players.map(p=>p.id)).size!==v.players.length)throw new Error('Profils invalides');
+ function validateGame(g,completed){
+  if(!g||typeof g.id!=='string'||!Array.isArray(g.players)||g.players.length!==2||!g.players.every(validP)||g.players[0].id===g.players[1].id||!g.players.some(p=>p.id===g.start)||!Array.isArray(g.moves)||!Array.isArray(g.layout)||g.layout.length!==25||g.layout.some(c=>!CATS.includes(c))||!Number.isFinite(Date.parse(g.created)))throw new Error('Partie invalide');
+  if(g.layout.filter(c=>c==='Y').length!==1)throw new Error('Plateau invalide');
+  if(!g.players.every(p=>v.players.some(q=>q.id===p.id)))throw new Error('Joueur manquant');
+  let turn=g.start,occ=new Set(),board=Array(25).fill(null);
+  for(let k=0;k<g.moves.length;k++){let m=g.moves[k];if(!m||m.player!==turn||!(m.index===null||(Number.isInteger(m.index)&&m.index>=0&&m.index<25&&!occ.has(m.index))))throw new Error('Tour invalide');if(m.index!==null){occ.add(m.index);board[m.index]=m.player;}turn=g.players.find(p=>p.id!==turn).id;if(k<g.moves.length-1&&(calc(board,g.players.map(p=>p.id)).wins.length||occ.size===25))throw new Error('Partie déjà terminée');}
+  rebuild(g);
+  if(g.result){let reason=g.result.reason,ended=g.result.ended;if(!['alignement','complet','sans-yams'].includes(reason)||!Number.isFinite(Date.parse(ended)))throw new Error('Résultat invalide');
+   if(reason==='alignement'&&!calc(g.board,g.players.map(p=>p.id)).wins.length||reason==='complet'&&!g.board.every(Boolean)||reason==='sans-yams'&&!onlyY(g))throw new Error('Fin de partie invalide');
+   g.result=gameResult(g,reason);g.result.ended=ended;
+  }else if(completed)throw new Error('Historique invalide');
+  return g;
+ }
+ v.history=v.history.map(g=>validateGame(g,true));if(new Set(v.history.map(g=>g.id)).size!==v.history.length)throw new Error('Parties en double');
+ if(v.active){v.active=validateGame(v.active,false);if(v.active.result&&!v.history.some(g=>g.id===v.active.id))throw new Error('Résultat manquant');if(!v.active.result&&v.history.some(g=>g.id===v.active.id))throw new Error('Partie dupliquée');}
+ return v;
+}
+function download(name,content,type){const blob=new Blob([content],{type});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
+function exportData(){download('Linotte_sauvegarde_'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(data,null,2),'application/json');toast('Sauvegarde exportée')}
+function exportCSV(){let rows=[['Partie','Date','Joueur 1','Joueur 2','Score 1','Score 2','Vainqueur','Fin','Tours','Cases remplies']];for(const g of data.history){let [a,b]=g.players;rows.push([g.id,g.result.ended,a.name,b.name,g.result.scores[a.id],g.result.scores[b.id],g.result.winner?player(g.result.winner,g).name:'Égalité',g.result.reason,g.moves.length,g.board.filter(Boolean).length])}let csv='\ufeff'+rows.map(r=>r.map(x=>'"'+String(x??'').replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(';')).join('\r\n');download('Linotte_parties.csv',csv,'text/csv;charset=utf-8');toast('Historique exporté')}
+$('importfile').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;try{let v=validate(JSON.parse(await f.text()));confirmModal('Restaurer la sauvegarde ?','Cette opération remplacera les profils, parties et données actuelles par '+v.players.length+' joueurs et '+v.history.length+' parties. Exportez vos données actuelles avant de les remplacer.','Restaurer',()=>{data=v;statsPlayer=historyPlayer=statsOpponent='all';viewGameId=null;save();closeModal();navigate('players');toast('Sauvegarde restaurée')})}catch(err){toast('Fichier invalide : '+err.message)}};
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b||b.disabled)return;
+ if(b.dataset.tab){navigate(b.dataset.tab);return}
+ if(b.hasAttribute('data-cell')&&tab==='play'){claim(Number(b.dataset.cell));return}
+ if(b.dataset.edit){profileModal(b.dataset.edit);return}
+ if(b.dataset.profileStats){statsPlayer=b.dataset.profileStats;statsOpponent='all';navigate('stats');return}
+ if(b.dataset.game){viewGameId=b.dataset.game;render();window.scrollTo(0,0);return}
+ if(b.dataset.deleteGame){let id=b.dataset.deleteGame;confirmModal('Supprimer cette partie ?','Cette partie sera supprimée de l’historique et des statistiques.','Supprimer',()=>{data.history=data.history.filter(g=>g.id!==id);if(data.active?.id===id)data.active=null;save();closeModal();viewGameId=null;render();toast('Partie supprimée')});return}
+ switch(b.dataset.act){case'new':newModal();break;case'add':profileModal();break;case'undo':undo();break;case'reopen':reopen();break;case'pass':pass();break;case'noY':noYams();break;case'close':closeModal();break;case'export':exportData();break;case'import':$('importfile').click();break;case'csv':exportCSV();break;case'backHistory':viewGameId=null;render();break}
+});
+document.addEventListener('change',e=>{switch(e.target.id){case'stats-player':statsPlayer=e.target.value;statsOpponent='all';render();break;case'stats-opponent':statsOpponent=e.target.value;render();break;case'stats-basis':statsBasis=e.target.value;render();break;case'history-filter':historyPlayer=e.target.value;render();break}});
+$('modalback').addEventListener('click',e=>{if(e.target===$('modalback'))closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+$('new-top').onclick=newModal;$('plus-icon').innerHTML=svg('plus',17);render();
+</script>
+</body>
+</html>
